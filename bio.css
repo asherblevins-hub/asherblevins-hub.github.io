@@ -1,0 +1,281 @@
+
+.nav-bar{
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    background-color: #0e2e4b;
+    z-index: 4;
+    
+    padding: 20%;
+    padding-top: 1%;
+    padding-bottom: 1%;
+    width: 50%;
+    min-height: 40px;
+    margin: 20px;
+    position: sticky; 
+    top: 0;
+
+    color: white;
+    text-decoration: none;
+}
+
+
+.link, .small-link:hover{
+    transform: scale(1.15);
+}.link{
+    transition: transform 0.1s ease;
+    font-weight: bold;
+    color: white;
+
+    display: inline-block;
+    text-decoration: none;
+    margin-left: 5px;
+    /* margin: 0 10px; */
+}.small-link{
+    transition: transform 0.1s ease;
+    
+    color: white;
+    text-decoration: none;
+    
+    /* display: inline-block; */
+    margin: 0 10px;
+    overflow: hidden;
+}
+
+
+/*  OLD STYLING  */
+
+
+h1 {
+    color: white;
+    width: 70%;
+    text-align: center;
+    justify-self:center;
+    padding: 3% 5%;
+    margin-bottom: 5%;
+    outline-color: gray;
+    outline-style: solid;
+    outline-width: 1px;
+    border-radius: 15px;
+    background-color: rgb(20, 20, 20);
+}
+
+body {
+    margin: 0;
+    /* font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
+    background-color: #0e2e4b;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    display: flex;
+    justify-self: center;
+    place-content: center;
+    color: #cccccc;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 1%;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    width: 10%;
+    height: auto;
+    background-color: #0e2e4b;
+}
+
+aboutme {
+    display: flex;
+    flex-direction: column;  /* Stacks the bio text on top and the photo/socials below */
+    align-items: center;     /* Centers both sections horizontally inside the box */
+    margin: 10% 30%;
+    padding: 30px;           /* Adds breathing room around the content */
+    background-color: rgb(20, 20, 20);
+    border-radius: 25px;
+    gap: 20px;               /* Adds clean spacing between the bio text and the photo */
+}
+
+aboutme row-img {
+    display: flex;
+    flex-direction: column;
+    align-items: center;     /* Centers the image and social icons inside row-img */
+    flex-basis: auto;        /* Overrides the 28% width so it doesn't hug the left side */
+    width: 100%;
+}
+
+aboutme img {
+    width: 200px;            /* Keeps your 200px circular size */
+    height: 200px;
+    object-fit: cover;       /* Prevents the image from stretching or squishing */
+    border-radius: 50%;
+}
+
+aboutme row-text {
+    /* align-items: center; */
+    /* flex-basis: 40%; */
+    /* background-color: rgb(20, 20, 20); */
+    width: auto;
+}
+
+row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-right: 10%;
+    margin-left: 10%;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    font-size: auto;
+    /* align-items: center; */
+    /* height: 60vh; */
+}
+
+bar {
+    display: flex;
+    flex-basis: 100%;
+    width: auto;
+    justify-content: center;
+    align-self: center;
+    padding-bottom: 40px;
+}
+
+bar row-text {
+    flex-basis: 80%;
+}
+
+row-text {
+    display: flex;
+    color: white;
+    flex-basis: 60%;
+    width: auto;
+    /* max-width: 600px; */
+    /* margin-right: 200px; */
+    margin-right: 0;
+}
+
+row-text article {
+    /* background-color: #164877; */
+    padding-inline: 20px;
+    border-radius: 15px;
+    outline-color: gray;
+    outline-style: solid;
+    outline-width: 1px;
+    background-color: rgb(20, 20, 20);
+    /* outline-offset: ; */
+}
+
+row-img{
+    /* display: flex; */
+    display: flex;
+    flex-basis: 28%;
+    flex-direction:column ;
+    justify-content:center;
+    align-items: center;
+}
+row-img a{
+    /* display: flex; */
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+/* row-img a img{
+} */
+
+row img {
+    width: 100%;
+    height: auto;
+    border-radius: 15%;
+}
+socials {
+    display: flex;
+    justify-content:space-evenly;
+    justify-self: center;
+    
+    padding: 10px 0;
+    margin-top: 10px;
+    width: 100%;
+}
+socials a {
+    width: 100%;
+    height: 100%;
+    margin-inline: 5%;
+}
+
+.fa-github, .fa-linkedin, .fa-itch-io, .fa-suitcase {
+    /* font-size: 300%; */
+    height: 100%;
+    width: 100%;
+    color: #cccccc;
+    /* flex-basis: 100%; */
+    /* max-width: 25px; */
+    /* width: 100%;
+    height: auto; */
+}
+
+/*  ACTIVITIES PAGE */
+
+containerhead {
+    display: flex;
+    justify-content: space-between;
+    /* margin-bottom: 10%; */
+    padding: 5% 10%;
+}
+
+container, container2 {
+    display: flex;
+    flex-basis:45%;
+    flex-wrap:wrap;
+    justify-content: center;
+   
+    margin-bottom: 10%;
+}
+
+container2 a img {
+    display: flex;
+    width: 10%;
+    height:auto;
+    flex-basis: 20%;
+    /* aspect-ratio: 1/1; */
+    border-radius: 15%;
+    margin-bottom: 10%;
+    justify-self: center;
+}
+
+container2 row-text{
+    flex-basis: 60%
+}
+
+container row-text {
+    flex-basis: 100%;
+}
+
+.break {
+  flex-basis: 100%;
+  height: 0;
+}
+container a, container2 a {
+    display: flex;
+    width: 100%;
+    height:auto;
+    justify-content: center;
+    /* aspect-ratio: 1/1; */
+}
+container a img{
+    display: flex;
+    width: 80%;
+    height:auto;
+    /* aspect-ratio: 1/1; */
+    border-radius: 15%;
+    margin-bottom: 10%;
+    justify-self: center;
+}
+
+/*  HOVER STUFF  */
+
+header b a:hover, img:hover, button:hover, nav li:hover, container a img:hover, .fa-github:hover, .fa-linkedin:hover, .fa-itch-io:hover, .fa-suitcase:hover{
+    transform: scale(1.15);
+}
+
+header b a, img, button, nav li, container a img, .fa-github, .fa-linkedin, .fa-itch-io, .fa-suitcase{
+    transition: transform 0.1s ease;
+}
